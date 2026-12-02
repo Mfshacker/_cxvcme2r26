@@ -344,7 +344,7 @@ function openInstallmentModal(productId, overridePrice = null, variantLabel = ""
   const modal = document.createElement("div");
   modal.className = "installment-modal is-open";
   modal.id = "installmentModal";
-  modal.innerHTML = `
+  modal.innerHTML =
     <div class="installment-dialog" role="dialog" aria-modal="true" aria-labelledby="installmentTitle">
       <div class="installment-header">
         <div>
@@ -370,7 +370,7 @@ function openInstallmentModal(productId, overridePrice = null, variantLabel = ""
         <p class="installment-note" style="margin-top:14px">Minimum deposit: R2,000. This is an estimate for enquiry purposes; final financing terms, fees and approval must be confirmed by AfriGadgets.</p>
         <button type="button" class="installment-cta" onclick="continueToInstallmentCheckout(${product.id}, ${effectivePrice}, ${JSON.stringify(variantLabel || "")})">Continue to Checkout</button>
       </div>
-    </div>`;
+    </div>;
   modal.addEventListener("click", (event) => { if (event.target === modal) closeInstallmentModal(); });
   document.body.appendChild(modal);
 }
